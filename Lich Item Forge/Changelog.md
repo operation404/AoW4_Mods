@@ -2,11 +2,37 @@
 
 ## Changelog
 
+### 0.8
+
+- Infusions
+  - Head
+    - Fixed Control Loss Immunity effect not displaying in tooltips.
+  - Chest
+    - Fixed Quill Hide effect not displaying in tooltips.
+    - Fixed Charge Resistance effect not displaying in tooltips.
+  - Legs
+    - **Pass Through** - Duplicate infusion removed. Requirement changed from 3 Astral Dew to 2.
+    - Fixed Slow Immunity effect not displaying in tooltips.
+    - Fixed Immobilized effect not displaying in tooltips.
+  - Ring
+    - **Swindler's Luck** - Fixed missing crit chance property.
+    - Fixed Morale Loss Immunity effect from not displaying in tooltips.
+    - Fixed Frenzy effects from not displaying in tooltips.
+  - Weapons
+    - Fixed missing tooltip strings for Quickloader infusion.
+    - **Smiting Weapon** - 1 cost. Adds +4/+8 spirit damage on repeating/single attacks against undead and fiends.
+    - **Inflict Volatile Charge** - 1 cost. Gives a 30/60% chance for single/repeating attacks to inflict volatile charge.
+    - **Volatile Summon** - 1 cost. Makes units summoned by the unit have Volatile Summon, causing them to explode on death.
+    - **Gravecall** - Changed to work on orbs and sword+staff. Effect changed from summong a decaying zombie every turn for the first 3 turns, to summong a decaying zombie every 2 turns.
+      - *Summoning decaying zombies at the very start of combat is not particularly good considering they drain hp each turn, and this is a 3 cost infusion. This version is I think more interesting, but I may need to increase the time between summons to 3 or perhaps 4 turns if it is too strong in practice. Or too clunky.*
+- Magic Materials
+  - Many infusions that required either 2 or 3 magic materials to unlock have had their required count reduced by 1. Infusions that only required a single magic material are unchanged.
+
 ### 0.7
 
 - Infusions
   - Helmet
-    - Fixed Judgement Aura having the incorrect property modifier.
+    - **Judgement Aura** - Fixed incorrect property modifier.
   - Ring
     - Fixed tooltips for Lucky and Opportunist.
 
