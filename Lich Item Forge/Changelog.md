@@ -2,6 +2,28 @@
 
 ## Changelog
 
+### 0.9
+
+- Magic Items
+  - **Staff of the Magi** - Fixed missing +10% magic damage property.
+- Infusions
+  - All Weapons
+    - **True Damage** - Cost reduced from 3 to 2.
+    - **Area Damage - Line** - Cost reduced from 3 to 2.
+    - **Area Damage - Cascade** - Cost reduced from 3 to 2.
+    - **Area Damage - Blast** - Cost reduced from 3 to 2.
+    - **Area Damage - Chain** - Damage percentage buffed from 30% to 50%.
+  - Melee Weapons
+    - **Executioner** - 3 cost. Chance to instantly kill a tier 1-3 unit, with the chance increasing based on the missing health of the target.
+      - *Single shot attacks have a base 120% chance and repeating has a base 100% chance. Scaling is 0-1 based on how much remaining hp the target has. A full health target has a 0% chance to die, a target at 0 hp has the full chance. Obviously 0 is dead, so 1 hp is very close to full chance. For single shots this will basically always kill unless the max hp of the target is insanely low. But there's a super slim chance repeating attacks don't, and I'm not sure if I like that or not.*
+    - **Mana Siphoner** - 3 cost. On unit kill, gain +10 combat casting points.
+    - **Heavy Charge** - 2 cost. Makes charge ignore charge resistance.
+      - *This is kinda hacky, it adds the property to the normal charge strike of the weapon. Ideally I'd replace that charge ability with the heavy charge strike ability, both for a cleaner tooltip and also that gives +30% per hex traveled instead of +20%. But I'm not sure if that has edge cases like the flame greathammer or maybe lances? I may need other heavy charge strike abilities made for those weapons if I go this route. Like the flame greathammer would need +8 fire damage per hex instead of +5 or something like that.*
+  - Magic Weapons
+    - **+10% Magic Damage** - 1 cost. Stacks with the +10% Magic Damage property on armor and misc items.
+    - **Ignore 2 Status Resistance** - 1 cost. Stacks with the Ignore 2 Status Resistance property on armor.
+    - **Ignore 2 Resistance** - 1 cost.
+
 ### 0.8
 
 - Infusions

@@ -111,3 +111,24 @@ msgid "LICH@UPGRADES@INFLICT_VOLATILE_CHARGE@DESCRIPTION"
 msgstr ""
 "Base attacks have a {VOLATILE_CHARGE_RESISTANCE>ResolvedStrength}% chance of "
 "inflicting {GLOBAL.PROPERTIES.VOLATILE_CHARGE.Hyperlink}."
+
+msgid "LICH@UNITPROPERTIES@IGNORE_RESISTANCE@MODIFIER@NAME"
+msgstr "Ignore Resistance"
+
+msgid "LICH@UPGRADES@IGNORE_RESISTANCE@NAME"
+msgstr ""
+"Ignore {IGNORE_RESISTANCE_DEFENSE_BYPASS>Resistance} "
+"{GLOBAL.ResistanceConcept.Hyperlink}"
+
+msgid "LICH@UPGRADES@IGNORE_RESISTANCE@DESCRIPTION"
+msgstr ""
+"Magic abilities ignore {IGNORE_RESISTANCE_DEFENSE_BYPASS>Resistance} "
+"{GLOBAL.ResistanceConcept.Hyperlink} on their targets."
+
+msgid "LICH@UPGRADESHEAVY_CHARGE@DESCRIPTION"
+msgstr "Heavy Charges ignore {GLOBAL.PROPERTIES.CHARGE_RESISTANCE.Hyperlink}."
+
+#~ msgid "LICH@UNITPROPERTIES@IGNORE_RESISTANCE@DESCRIPTION"
+#~ msgstr ""
+#~ "All abilities ignore {IGNORE_RESISTANCE_DEFENSE_BYPASS>Resistance} "
+#~ "{GLOBAL.ResistanceConcept.Hyperlink} on their targets."
