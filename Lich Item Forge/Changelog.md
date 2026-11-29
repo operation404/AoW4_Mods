@@ -2,6 +2,30 @@
 
 ## Changelog
 
+### 0.10
+
+- Infusions
+  - All Weapons
+    - **Cleansing Fire** - Cost reduced from 3 to 2.
+    - **Area Damage - Line** - Can now apply additional effects to secondary targets.
+    - **Area Damage - Cascade** - Can now apply additional effects to secondary targets.
+    - **Area Damage - Blast** - Can now apply additional effects to secondary targets.
+    - **Area Damage - Chain** - Can now apply additional effects to secondary targets.
+  - Melee Weapons
+    - **Bloody Edge** - 4 cost. Increases crit chance and damage by +50%.
+      - *The original item this is from is only tier 3, but the math on the effects of this infusion when compared to the existing crit chance and crit damage infusions would put this even higher than 4 cost. I'm keeping it at 4 so that it can at least be crafted, but it is really good efficiency if all you care about is crit.*
+  - Rings
+    - Fixed Lucky Ring tooltip missing the value of the crit chance modifier.
+  - Amulets & Misc
+    - **+10% Magic Damage** - Cost increased from 1 to 2.
+    - **+10% Melee Damage** - Cost increased from 1 to 2.
+    - **+10% Missile Damage** - Cost increased from 1 to 2.
+
+- Known Issues
+  - **Heavy Charge**
+    - The implementation of this infusion is clunky and leads to some incorrect tooltips when used. Because the bonuses are added as bonus effects to the base charge ability of the weapon, the charge ability will still show as being blocked by units with charge resistance even though it will actually bypass charge resistance as intended.
+    - Unless I figure out a way to fix the base charge tooltip when this infusion is applied, the only solution I can think of is to disable the base charge strike ability of the weapon and add a heavy charge strike to the unit, but I would need to make a few variants of the infusion for the different types of charges. There are 3 that I currently know of: basic charge weapons, the flame hammer, and lances.
+
 ### 0.9
 
 - Magic Items
