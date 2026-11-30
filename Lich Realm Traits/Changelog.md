@@ -2,6 +2,11 @@
 
 ## Changelog
 
+### 0.4
+
+- Realm Traits
+  - **Agnostic Magic Materials** - Added Void Stones.
+
 ### 0.3
 
 - Realm Trait Changes:

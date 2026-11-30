@@ -100,3 +100,13 @@ msgstr ""
 
 msgid "LICH@TRAIT_LICH_REGENERATING_INFESTATIONS@NAME"
 msgstr "Lich Regenerating Infestations"
+
+msgid "LICH@TRAIT_MINERAL_ABUNDANCE@NAME"
+msgstr "Mineral Abundance"
+
+msgid "LICH@TRAIT_MINERAL_ABUNDANCE@DESCRIPTION"
+msgstr ""
+"The earth of this realm is packed with metals and minerals, making them "
+"unusually abundant.[bulletlist][bullet/]{GLOBAL.ManaConcept.Hyperlink} <<m:"
+"{GLOBAL.NodeConcept.Hyperlink}>>, and <<m:{GLOBAL.PickupConcept.Hyperlink}>> "
+"are [abilityblue]abundant[/abilityblue].[/bulletlist]"

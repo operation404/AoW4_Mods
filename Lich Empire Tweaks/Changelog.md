@@ -2,6 +2,12 @@
 
 ## Changelog
 
+### 0.2
+
+- Empire Skills
+  - Astral
+    - **Rite of Conjuration** - Fixed broken tag link. Added Void Stones to list of land materials.
+
 ### 0.1
 
 - Empire Skills

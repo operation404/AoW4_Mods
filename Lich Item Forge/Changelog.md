@@ -2,11 +2,18 @@
 
 ## Changelog
 
+### 0.12
+
+- Infusions
+  - All Weapons
+    - **Rampant Fire** - Cost changed from 2 to 1.
+
 ### 0.11
 
 - Infusions
-  - **Rampant Fire** - 2 cost. Base attacks set the ground beneath the target on fire. Works with area damage infusions.
-    - *Fixed size AoE attacks (blast and line) will always set the ground on fire in the full AoE. AoE effects that chain between units (chain and cascade) only set fire beneath affected units.*
+  - All Weapons
+    - **Rampant Fire** - 2 cost. Base attacks set the ground beneath the target on fire. Works with area damage infusions.
+      - *Fixed size AoE attacks (blast and line) will always set the ground on fire in the full AoE. AoE effects that chain between units (chain and cascade) only set fire beneath affected units.*
 
 ### 0.10
 
