@@ -125,8 +125,19 @@ msgstr ""
 "Magic abilities ignore {IGNORE_RESISTANCE_DEFENSE_BYPASS>Resistance} "
 "{GLOBAL.ResistanceConcept.Hyperlink} on their targets."
 
-msgid "LICH@UPGRADESHEAVY_CHARGE@DESCRIPTION"
+msgid "LICH@UPGRADES@HEAVY_CHARGE@DESCRIPTION"
 msgstr "Heavy Charges ignore {GLOBAL.PROPERTIES.CHARGE_RESISTANCE.Hyperlink}."
+
+msgid "LICH@UPGRADES@RAMPANT_FIRE@NAME"
+msgstr "Rampant Fire"
+
+msgid "LICH@UPGRADES@RAMPANT_FIRE@DESCRIPTION"
+msgstr ""
+"Base attacks set the ground beneath the target "
+"{GLOBAL.OnFireConcept.Hyperlink}."
+
+msgid "LICH@UPGRADES@RAMPANT_FIRE@MODIFIER@DESCRIPTION"
+msgstr "Sets the ground beneath the target {GLOBAL.OnFireConcept.Hyperlink}."
 
 #~ msgid "LICH@UNITPROPERTIES@IGNORE_RESISTANCE@DESCRIPTION"
 #~ msgstr ""
