@@ -139,6 +139,20 @@ msgstr ""
 msgid "LICH@UPGRADES@RAMPANT_FIRE@MODIFIER@DESCRIPTION"
 msgstr "Sets the ground beneath the target {GLOBAL.OnFireConcept.Hyperlink}."
 
+msgid "LICH@UPGRADES@MAGE_SLAYER@NAME"
+msgstr "Mage Slayer"
+
+msgid "LICH@UPGRADES@SHIVERMIST_SPIDERS@NAME"
+msgstr "Shivermist Spiders"
+
+msgid "LICH@UPGRADES@QUICKENED_MOVEMENT@NAME"
+msgstr "Quickened Movement"
+
+msgid "LICH@UPGRADES@QUICKENED_MOVEMENT@DESCRIPTION"
+msgstr ""
+"Gain +{QUICKENED_MOVEMENT_TACTICAL_MOVE_POINT_MODIFIER>PointBonus}"
+"{GLOBAL.CombatSpeedConcept.Hyperlink}."
+
 #~ msgid "LICH@UNITPROPERTIES@IGNORE_RESISTANCE@DESCRIPTION"
 #~ msgstr ""
 #~ "All abilities ignore {IGNORE_RESISTANCE_DEFENSE_BYPASS>Resistance} "

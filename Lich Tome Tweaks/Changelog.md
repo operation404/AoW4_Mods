@@ -2,6 +2,22 @@
 
 ## Changelog
 
+### 0.7
+
+- Tomes
+  - Tome of the Artificer
+    - **Bolt Repeater** - Damage increased from 10 to 12.
+      - *Though not as bad as the catapult-ballista situation, bolt repeaters still aren't a super desirable tower. They are actually an upgrade unlike catapults, but both needing a research and the gold+production to build them does make them a bit of a hard sell. This is a small boost for now. If it needs more I can raise the damage, and if it's too much I can reduce the damage of the outer ring back down to 10 so only the center is boosted.*
+  - Tome of the Dreadnaught
+    - **Great Bombard** - Siege project fortification damage increased from 3 to 4.
+  - Tome of Devastation
+    - **Devastator Spheres** - Detonate radius increased from 1 to 2. Damage in inner 1-hex radius unchanged. Damage in outer radius does 10 damage to units and 20 to structures. Fire is still only placed in the inner 1-hex radius. Siege project fortification damage increased from 3 to 4.
+  - Tome of the Creator
+    - **Earthshatter Engine** - Unit damage increased from 20 to 30. Obstacle damage increased from 40 to 50. Siege project fortification damage increased from 5 to 6.
+- Units
+  - **Catapult** - Base damage increased to 30, outer ring damage multiplier reduced from 1 to 0.66.
+    - *Catapult tower was often viewed as a downgrade to ballista because priority target focus is generally more valuable than smaller amounts of damage across multiple units. Ballista have base 30 damage, so I have changed catapults to do 30 damage to their main target and 20 in the aoe around them. I hope this makes them more of a direct upgrade to ballista that the game suggests they are, though obviously splash damage can still get in the way of priority target focus if you have allies near the target. It honestly may not even be problematic to make catapults just do the full 30 damage in the entire AoE, but starting with just this change for now.*
+
 ### 0.6
 
 - Tomes

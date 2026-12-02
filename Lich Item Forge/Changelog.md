@@ -6,7 +6,26 @@
 
 - Infusions
   - All Weapons
-    - **Rampant Fire** - Cost changed from 2 to 1.
+    - **Mage Slayer** - 2 cost. Attacks deal +40% damage against battlemage units, support units, and wizard kings.
+    - **Status Effect Immunity: Burning** - 1 cost.
+    - **Rampant Fire** - Cost changed from 2 to 1. Added ground effect exclusive tag, can no longer be used with the Magma Orb pantheon item or the Cleansing Fire infusion.
+      - *My Rampant Fire infusion was not added to the Magma Orb purely due to wanting to avoid the headache that would arise from circular references. This means items made from the pantheon template won't place additional ground fire when used with Area Damage infusions.*
+    - **Combust** - 2 cost. Deal 10 fire damage, with an additional +10 per stack of burning.
+  - Melee Weapons
+    - **Embolden Allies** - 2 cost. Gives allies in a 2-hex radius 3 rally and 2 strengthened.
+    - **Anathema** - 2 cost. Chance to instantly kill magic origin unit. Base 140% chance for single shot weapons, 110% for repeating.
+    - **Fire Aura** - 3 cost. Deal 8 fire damage and inflict burning to adjacent enemies at start of turn.
+    - **Frost Aura** - 3 cost. Deal 8 frost damage and inflict chilled to adjacent enemies at start of turn.
+    - **Shivermist Spiders** - 3 cost. Enemies killed turn into weakened ice spiders.
+    - **Assassinate** - cost reduced from 2 to 1.
+    - **Power Cleave** - cost reduced from 2 to 1.
+    - **Whirlwind** - cost reduced from 2 to 1.
+  - Ranged Weapons
+    - **Take Aim** - 1 cost. A 3-leave-1 action that gives +80% accuracy to the next ranged attack.
+  - Magic Weapons
+    - **Lithorine Shardlancer Companion** - 3 cost. Summons a Lithorine Shardlancer at the start of combat.
+  - Leg Armor
+    - **Quickened Movement** - 2 cost. Gives +1 combat speed, stacking with the infusions Fast Movement and Very Fast Movement as well as mounts.
 
 ### 0.11
 
