@@ -2,6 +2,13 @@
 
 ## Changelog
 
+### 0.5
+
+- New Realm Traits
+  - **Mineral Abundance** - Similar to Crystalline Abundance, but with increased rates of production and gold nodes and pickups.
+- Realm Traits
+  - **Lich Regenerating Infestations** - Testing a new version that spawns a number of infestations based on the number of players randomly across the world every 10 turns. It is meant to be an in between of the original realm trait and the first iteration from this mod.
+
 ### 0.4
 
 - Realm Traits
