@@ -153,6 +153,14 @@ msgstr ""
 "Gain +{QUICKENED_MOVEMENT_TACTICAL_MOVE_POINT_MODIFIER>PointBonus}"
 "{GLOBAL.CombatSpeedConcept.Hyperlink}."
 
+msgid "LICH@UPGRADES@HEAVILY_ARMORED@NAME"
+msgstr "Heavily Armored"
+
+msgid "LICH@UPGRADES@HEAVILY_ARMORED@DESCRIPTION"
+msgstr ""
+"Grants +{DEFENSE>DEF_MOD>Armor} {GLOBAL.DefenseConcept.Hyperlink}, but "
+"prevents use of Mounts."
+
 #~ msgid "LICH@UNITPROPERTIES@IGNORE_RESISTANCE@DESCRIPTION"
 #~ msgstr ""
 #~ "All abilities ignore {IGNORE_RESISTANCE_DEFENSE_BYPASS>Resistance} "

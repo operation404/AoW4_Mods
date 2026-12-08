@@ -2,6 +2,16 @@
 
 ## Changelog
 
+### 0.13
+
+- Infusions
+  - Melee Weapons
+    - **Embolden Allies** - Fixed incorrect Torso tag, allowing the ability to appear on generated chest items.
+  - Leg Armor
+    - **Heavily Armored** - 2 cost. Gives +3 defense but disables using mounts.
+- Weapons
+  - **Breachgun** - Fixed cooldown reduction applying to all Magic Weapon abilities instead of just Magic Weapon (base).
+
 ### 0.12
 
 - Infusions

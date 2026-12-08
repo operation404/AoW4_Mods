@@ -108,6 +108,73 @@ msgid "LICH@TRAIT_MINERAL_ABUNDANCE@DESCRIPTION"
 msgstr ""
 "The earth of this realm is packed with metals and minerals, making them "
 "unusually abundant.[bulletlist][bullet/]{GLOBAL.GoldConcept.Hyperlink} and "
-"{GLOBAL.ProductionConcept.Hyperlink} <<m:{GLOBAL.NodeConcept.Hyperlink}>>, "
-"and <<m:{GLOBAL.PickupConcept.Hyperlink}>> are [abilityblue]abundant[/"
-"abilityblue].[/bulletlist]"
+"{GLOBAL.StructureProductionConcept.Hyperlink} <<m:"
+"{GLOBAL.NodeConcept.Hyperlink}>>, and <<m:{GLOBAL.PickupConcept.Hyperlink}>> "
+"are [abilityblue]abundant[/abilityblue].[/bulletlist]"
+
+msgid "LICH@HIGH_POPULATION@NAME"
+msgstr "High Population"
+
+msgid "LICH@HIGH_POPULATION@DESCRIPTION"
+msgstr ""
+"This realm features greater civilization than others.[bulletlist]"
+"[bullet/]<<m:{GLOBAL.IndependentCityConcept.Hyperlink}>> are "
+"[abilityblue]Common[/abilityblue].[/bulletlist]"
+
+msgid "LICH@GEOGRAPHY@WATER_LAKES@NAME"
+msgstr "Water Lakes"
+
+msgid "LICH@GEOGRAPHY@WATER_LAKES@DESCRIPTION"
+msgstr ""
+"This realm consists of one large landmass pocked with lakes of water."
+"[bulletlist][bullet/]This realm features a single massive landmass."
+"[bullet/]This realm features lakes of water.[bullet/]Each "
+"{GLOBAL.EmpireConcept.Hyperlink} shares a single landmass.[/bulletlist]"
+
+msgid "LICH@GEOGRAPHY@LARGE_WATER_LAKES@NAME"
+msgstr "Water Lakes (Large)"
+
+msgid "LICH@GEOGRAPHY@QUARTERED_SMALL@NAME"
+msgstr "Quartered (Small Map Version)"
+
+msgid "LICH@GEOGRAPHY@QUARTERED_CROSS_SMALL@NAME"
+msgstr "Quartered Cross (Small Map Version)"
+
+msgid "LICH@GEOGRAPHY@QUARTERED_CROSS@NAME"
+msgstr "Quartered Cross"
+
+msgid "LICH@GEOGRAPHY@LAND_MOUNTAINS@NAME"
+msgstr "Land with Wider Mountains"
+
+msgid "LICH@GEOGRAPHY@LAND_LAKES_MOUNTAINS@NAME"
+msgstr "Land with Lakes"
+
+msgid "LICH@MASSIVE_UNDERGROUND@NAME"
+msgstr "Massive Underground"
+
+msgid "LICH@MASSIVE_UNDERGROUND@DESCRIPTION"
+msgstr ""
+"This realm has unusually large caverns.[bulletlist][bullet/]The "
+"{GLOBAL.UndergroundConcept.Hyperlink} is [abilityblue]bigger[abilityblue/].[/"
+"bulletlist]"
+
+msgid "LICH@UNDERGROUND_ONLY@NAME"
+msgstr "Underground Only"
+
+msgid "LICH@UNDERGROUND_ONLY@DESCRIPTION"
+msgstr "This realm has no surface."
+
+#~ msgid "LICH@GEOGRAPHY@LAND@NAME"
+#~ msgstr "Land (Flat)"
+
+#~ msgid "LICH@GEOGRAPHY@LAND_LAKES@NAME"
+#~ msgstr "Land with Lakes (Flat)"
+
+#, fuzzy
+#~| msgid "LICH@GEOGRAPHY@WATER_LAKES@DESCRIPTION"
+#~ msgid "LICH@GEOGRAPHY@LARGE_LAKES@DESCRIPTION"
+#~ msgstr ""
+#~ "This realm consists of one large landmass pocked with lakes of water."
+#~ "[bulletlist][bullet/]This realm features a single massive landmass."
+#~ "[bullet/]This realm features lakes of water.[bullet/]Each "
+#~ "{GLOBAL.EmpireConcept.Hyperlink} shares a single landmass.[/bulletlist]"

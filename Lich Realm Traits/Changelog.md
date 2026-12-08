@@ -2,6 +2,15 @@
 
 ## Changelog
 
+### 0.6
+
+- New Realm Traits
+  - **High Population** - Increases the spawn rate of Free Cities.
+  - **Massive Underground** - Larger underground with bigger caverns.
+  - **Water Lakes** - Similar to lava lakes, but with water. Very high water density.
+  - **Land with Lakes** - Traditional land make with scattered lakes. Far less water.
+  - **Quartered** - Map is divided by water into 4 sections. Has a + and x shaped variant.
+
 ### 0.5
 
 - New Realm Traits

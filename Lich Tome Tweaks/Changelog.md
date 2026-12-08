@@ -2,6 +2,15 @@
 
 ## Changelog
 
+### 0.8
+
+- Tomes
+  - Tome of Enchantment
+    - **Summon Iron Golem Assistant** - Replaced incorrect Astral tag with Materium tag.
+
+- Known Issues
+  - Unlocking the Unnatural Recovery shadow empire skill will overwrite the Construct Repair skill from Tome of the Construct, preventing construct repair with gold and only allowing recovery with mana.
+
 ### 0.7
 
 - Tomes
