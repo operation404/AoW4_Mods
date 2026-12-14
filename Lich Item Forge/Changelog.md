@@ -10,7 +10,7 @@
   - Leg Armor
     - **Heavily Armored** - 2 cost. Gives +3 defense but disables using mounts.
 - Weapons
-  - **Breachgun** - Fixed cooldown reduction applying to all Magic Weapon abilities instead of just Magic Weapon (base).
+  - **Breachgun** - Fixed cooldown reduction applying to all Magic Weapon abilities instead of just Magic Weapon (base). Fixed disabling mount slot.
 
 ### 0.12
 
